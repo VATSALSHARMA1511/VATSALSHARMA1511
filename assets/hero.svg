@@ -1,0 +1,43 @@
+<svg viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <style>
+    .bg { fill: #ffffff; }
+    .grid { stroke: #e7e7e7; stroke-width: 1; }
+    .node { fill: #d8d8d8; }
+    .name { fill: #111111; }
+    .role { fill: #6b6b6b; }
+    .accent { stroke: #111111; stroke-width: 1.4; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      .grid { stroke: #1e242c; }
+      .node { fill: #2a323c; }
+      .name { fill: #f2f2f2; }
+      .role { fill: #8b949e; }
+      .accent { stroke: #f2f2f2; }
+    }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1200" height="260"/>
+
+  <!-- restrained grid, no gradients, no glow -->
+  <g class="grid">
+    <line x1="0" y1="40" x2="1200" y2="40"/>
+    <line x1="0" y1="220" x2="1200" y2="220"/>
+    <line x1="80" y1="0" x2="80" y2="260"/>
+    <line x1="1120" y1="0" x2="1120" y2="260"/>
+  </g>
+
+  <g class="node">
+    <circle cx="80" cy="40" r="3"/>
+    <circle cx="1120" cy="40" r="3"/>
+    <circle cx="80" cy="220" r="3"/>
+    <circle cx="1120" cy="220" r="3"/>
+  </g>
+
+  <!-- single deliberate accent line, underscoring the name -->
+  <line class="accent" x1="80" y1="168" x2="220" y2="168"/>
+
+  <text x="80" y="140" class="name" font-size="46" font-weight="600" letter-spacing="-0.5">Vatsal Sharma</text>
+  <text x="80" y="196" class="role" font-size="17" letter-spacing="0.2">Backend &amp; AI Systems — B.Tech CSE, VIT Vellore</text>
+
+  <text x="1120" y="140" text-anchor="end" class="role" font-size="14" letter-spacing="1.5">CHENNAI, IN</text>
+</svg>
